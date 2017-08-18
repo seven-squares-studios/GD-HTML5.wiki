@@ -18,5 +18,5 @@ Users who sign up as publishers do have the correct role.
 These users are just shown with the incorrect label on the website.
 We are working on resolving this.
 
-### Why is my API tag is not marked as active?
+### Why is my API tag not marked as active?
 This is a known issue which is being investigated.
